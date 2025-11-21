@@ -1,31 +1,11 @@
-  h1{
-                color: rgb(0, 0, 0);
-            }
-              body {
-                background-color: rgb(227, 210, 159);
-                font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-            }
-              h2{
-                color: rgb(0, 0, 0);
-            }
-            img{
-                width: 200px;
-                height: auto;
-            }
-            body{
-              display: flex;
-              align-items: center;
-              flex-flow: column-reverse;
-            }
-
-            body {
-    background-color: rgb(225, 210, 159);
+         body {
+    background-color: #121212;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     margin: 0;
     padding: 40px;
 }
 
-/* container for picture + text */
+
 .profile-container {
     display: flex;
     align-items: center;
@@ -33,34 +13,248 @@
     gap: 40px;
 }
 
-/* round profile picture */
+
 .profile-pic {
-    width: 250px;
-    height: 250px;
+    width: 300px;
+    height: 300px;
     border-radius: 50%;
     object-fit: cover;
-    border: 5px solid black;
+    border: 5px solid rgb(106, 105, 112);
 }
 
-/* text beside the picture */
+
 .profile-text {
     max-width: 600px;
 }
 
-/* headings and text styling */
+
 h1 {
-    color: black;
-    font-size: 32px;
-    margin-bottom: 10px;
+    font-size: 4rem;
+    background-color: #000000;
+    background-image: linear-gradient(to top, #b721ff 0%, #21d4fd 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+
 }
 
 h2 {
-    color: #3b2d1f;
-    font-size: 24px;
+    font-size: 2rem;
+    background-color: #000000;
+    background-image: linear-gradient(to left, #b721ff 0%, #21d4fd 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+
 }
 
 p {
+    font-size: 20px;
+    background-color: #ff8177;
+    background-image: linear-gradient(to top, #b997e1 0%, #f3d1e8 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+h3 {
+    font-size: 15px;
+    background-color: #ff8177;
+    background-image: linear-gradient(to top, #7a2cd4 0%, #e21ea4 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+body {
+    background-image: url("images/bg2.jpg");
+    background-size: cover;       
+    background-position: center;  
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+}
+
+h4 {
+    background-color: #ff8177;
+    background-image: linear-gradient(to top, #b997e1 0%, #f3d1e8 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-image: url("images/bg2.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #e5d3ff;
+}
+
+
+.container {
+    padding: 40px;
+}
+
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #caa4ff;
+}
+
+.subtitle {
+    font-size: 20px;
+    margin-bottom: 40px;
+    color: #d7c4ff;
+}
+
+
+.box {
+    background: rgba(0, 0, 0, 0.5);
+    padding: 25px;
+    margin-top: 40px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px #6a38ff;
+}
+
+
+.box h2 {
+    font-size: 28px;
+    color: #9d7dfc;
+    margin-bottom: 20px;
+}
+
+
+.flex-row {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 15px;
+    padding: 20px;
+    width: 260px;
+    text-align: center;
+    box-shadow: 0 0 10px #7a5fff;
+    transition: 0.3s;
+}
+
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #a67bff;
+}
+
+
+.card h3 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #d4b8ff;
+}
+
+
+.card i {
+    font-size: 40px;
+    color: #b38bff;
+}
+
+
+.goal-card {
+    transition: transform 0.3s, box-shadow 0.3s, color 0.3s;
+}
+
+.goal-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 20px #a67bff;
+}
+
+.goal-card i {
+    transition: color 0.3s, transform 0.3s;
+}
+
+.goal-card:hover i {
+    color: #d4b8ff; 
+    transform: scale(1.2); 
+}
+
+.contact {
+    padding: 40px 20px;
+    text-align: center;
+    color: #e5d3ff;
+}
+
+.contact h2 {
+    color: #9d7dfc;
+    margin-bottom: 20px;
+}
+
+.contact-item {
     font-size: 18px;
-    color: #1a1a1a;
-    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.contact-item i {
+    margin-right: 8px;
+    transition: 0.3s;
+}
+
+.contact-item i.fa-facebook {
+    color: #3b5998;
+}
+
+.contact-item i.fa-instagram {
+    color: #E1306C;
+}
+
+.contact-item i.fa-phone {
+    color: #7a5fff;
+}
+
+.contact-item a {
+    color: #d4b8ff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.contact-item a:hover {
+    color: #ffffff;
+}
+
+p1 {
+    font-size: 20px;
+    background-color: #ff8177;
+    background-image: linear-gradient(to top, #b997e1 0%, #f3d1e8 100%);
+    background-size: 100%;
+    -webkit-background-clip: text;
+    -moz-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    -moz-text-fill-color: transparent;
+}
+
+
+.contact-profile .contact-image img,
+.profile-container .profile-pic {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.contact-profile .contact-image img:hover,
+.profile-container .profile-pic:hover {
+    transform: scale(1.05); 
+    box-shadow: 0 0 20px #b38bff; 
 }
